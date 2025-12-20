@@ -11,5 +11,5 @@
 }
 
 .pageTitle {
-  font-size: 3
+  font-size: 3rem; /* fixed */
 }

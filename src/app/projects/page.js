@@ -10,40 +10,42 @@ export default function Projects() {
   const projects = [
     {
       id: 1,
-      title: "",
-      description: "",
-      technologies: [],
-      image: "",
-      year: "",
+      title: "Modélisation et Synthèse d'une Commande de Deux Moteurs avec MATLAB, Simulink, et TrueTime",
+      description: "Implémentation d’algorithmes de commande et analyse des performances du système",
+      technologies: [""],
+      image: "/images/le_schema_simulink.png",
+      year: "2024/2025",
       category: ""
     },
     {
       id: 2,
-      title: "",
-      description: "",
+      title: "Conception et réalisation d’un tachymètre numérique",
+      description: "Utilisation d’un microcontrôleur PIC16F877A pour le traitement du signal analogique (0–60 V) et la gestion de l’affichage.",
       technologies: [""],
-      image: "",
-      year: "",
+      image: "/images/pic2.png",
+      year: "2024/2025",
       category: ""
     },
     {
       id: 3,
-      title: "",
-      description: "",
+      title: "Automatic Number Plate Recognition (ANPR) System Using Raspberry Pi 3",
+      description: "A real-time vehicle number plate recognition system built using Raspberry Pi 3 and a camera. The project applies image processing and OCR techniques to detect and recognize license plates",
       technologies: [""],
-      image: "",
+      image: "/images/Capture2.png",
       year: "",
       category: ""
     },
     {
       id: 4,
-      title: "",
-      description: "",
+      title: "LearnHub — Educational Management Platform",
+      description: "LearnHub is a MERN stack web application that helps schools and training centers manage courses, students, attendance, and assignments efficiently. With a responsive React.js interface, secure Node.js/Express.js backend, and MongoDB database, it streamlines academic management while providing a user-friendly experience for students, teachers, and administrators.",
       technologies: [""],
-      image: "",
+      image: "/images/work.jpg",
+      
       year: "",
       category: ""
     },
+    /*
     {
       id: 5,
       title: "",
@@ -62,6 +64,7 @@ export default function Projects() {
       year: "",
       category: ""
     }
+      */
   ]
 
   const categories = [""]

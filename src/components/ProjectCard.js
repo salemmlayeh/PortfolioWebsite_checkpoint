@@ -1,10 +1,11 @@
+'use client'
+
+import { useState } from 'react'
 import styles from './ProjectCard.module.css'
 
 export default function ProjectCard({ project }) {
-  // make the component defensive: if project is missing or some fields are undefined,
-  // provide sensible defaults so the component won't crash at render time.
   const {
-    image = '',
+    image,
     title = 'Untitled Project',
     category = '',
     year = '',
@@ -12,19 +13,22 @@ export default function ProjectCard({ project }) {
     technologies = [],
   } = project || {}
 
+  // State to handle fallback image
+  const [imgSrc, setImgSrc] = useState(image || '')
+
   return (
     <div className={styles.projectCard}>
       <div className={styles.projectImage}>
-        {/* <img
-          src={image}
+        <img
+          src={imgSrc || `https://via.placeholder.com/400x250/667eea/ffffff?text=${encodeURIComponent(title)}`}
           alt={title}
-          onError={(e) => {
-            // use currentTarget to ensure correct element reference in React SyntheticEvent
-            e.currentTarget.src =
-              'https://via.placeholder.com/400x250/667eea/ffffff?text=' +
-              encodeURIComponent(title)
-          }}
-        /> */}
+          onError={() =>
+            setImgSrc(
+              `https://via.placeholder.com/400x250/667eea/ffffff?text=${encodeURIComponent(title)}`
+            )
+          }
+        />
+
         <div className={styles.projectOverlay}>
           <span className={styles.projectCategory}>{category}</span>
         </div>
@@ -39,7 +43,7 @@ export default function ProjectCard({ project }) {
         <p className={styles.projectDescription}>{description}</p>
 
         <div className={styles.projectTechnologies}>
-          {(technologies || []).map((tech, index) => (
+          {technologies.map((tech, index) => (
             <span key={index} className={styles.techTag}>
               {tech}
             </span>
