@@ -38,23 +38,25 @@ export default function Projects() {
     {
       id: 4,
       title: "LearnHub — Educational Management Platform",
-      description: "LearnHub is a MERN stack web application that helps schools and training centers manage courses, students, attendance, and assignments efficiently. With a responsive React.js interface, secure Node.js/Express.js backend, and MongoDB database, it streamlines academic management while providing a user-friendly experience for students, teachers, and administrators.",
+      description: "LearnHub est mon dernier projet réalisé lors de mon bootcamp en développement web. Il s’agit d’une application web MERN permettant aux écoles et centres de formation de gérer efficacement les cours, les étudiants, les présences et les devoirs. Avec une interface réactive en React.js, un backend sécurisé en Node.js/Express.js et une base de données MongoDB, LearnHub facilite la gestion académique tout en offrant une expérience utilisateur intuitive pour les étudiants, enseignants et administrateurs",
+
       technologies: [""],
       image: "/images/work.jpg",
       
-      year: "",
+      year: "2025/2026",
+      category: "Web Development"
+    },
+    
+    {
+      id: 5,
+      title: "Dashboard Maison Intelligente",
+      description: "Dashboard interactif pour une maison connectée, collectant les données de capteurs de luminosité, humidité et température depuis une base de données. Affichage de courbes dynamiques et alertes en temps réel pour la surveillance de l’environnement de la maison.",
+      technologies: [""],
+      image: "/images/maison.png",
+      year: "2025/2026",
       category: ""
     },
     /*
-    {
-      id: 5,
-      title: "",
-      description: "",
-      technologies: [""],
-      image: "",
-      year: "",
-      category: ""
-    },
     {
       id: 6,
       title: "",

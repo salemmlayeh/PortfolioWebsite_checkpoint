@@ -60,3 +60,30 @@
     font-size: 2rem;
   }
 }
+/* =========================
+   SKILLS SECTION STYLING
+   ========================= */
+
+/* Skill cards titles (h3) */
+.skillsContainer h3 {
+  font-size: 1.25rem;
+  font-weight: 800;              /* very bold */
+  margin-bottom: 14px;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;     /* optional but very pro */
+  color: #1f2937;                /* dark strong color */
+}
+
+/* Skill tags (content) */
+.skillTags span {
+  font-size: 0.9rem;
+  font-weight: 400;              /* normal weight */
+  color: #4b5563;                /* softer than title */
+}
+
+/* Optional: better spacing */
+.skillTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

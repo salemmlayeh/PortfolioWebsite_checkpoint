@@ -6,6 +6,7 @@ export const metadata = {
 }
 
 export default function About() {
+  
   const education = [
     {
       degree: "Electrical and Automation Engineering",
@@ -32,33 +33,37 @@ export default function About() {
       title: "Stage d'initiation d'ingénierie",
       company: "OMV",
       period: "07/2025 - 08/2025",
-      description: "I completed an internship at OMV, where I gained hands-on experience in the energy and oil industry, applying engineering principles to real-world operations and projects."
+      description: "i completed an internship at OMV, where I gained hands-on experience in the energy and oil industry, applying engineering principles to real-world operations and projects."
     },
     
   ]
 
-  const certifications = [
-    {
-      name: "CCNA: Switching, Routing, and Wireless Essentials",
-      issuer: "CISCO",
-      icon: "🌐"
-    },
-    {
-      name: "Introduction to Cybersecurity",
-      issuer: "CISCO",
-      icon: "🔒"
-    },
-    {
-      name: "CyberOps Associate",
-      issuer: "CISCO",
-      icon: "🛡️"
-    },
-    {
-      name: "IT Specialist - Python",
-      issuer: "Certiport",
-      icon: "🐍"
-    }
-  ]
+ const certifications = [
+  {
+    name: "Machine Learning in Python",
+    issuer: "365 Data Science"
+  },
+  {
+    name: "Oracle Cloud Infrastructure 2025 Certified Foundations Associate",
+    issuer: "Oracle"
+  },
+  {
+    name: "AI Fundamentals Certificate",
+    issuer: "DataCamp"
+  },
+  {
+    name: "Linux Essentials Certificate",
+    issuer: "Cisco Networking Academy"
+  },
+  {
+    name: "Postman API Fundamentals Student Expert",
+    issuer: "Postman"
+  },
+  {
+    name: "Software Development Bootcamp",
+    issuer: "GOMYCODE"
+  }
+];
 
   return (
     <div className={styles.aboutPage}>
@@ -76,9 +81,9 @@ export default function About() {
       <section className="section">
         <div className="container">
           <div className={styles.introCard}>
-            <h2>who am i ?</h2>
+            <h2>Qui je suis ?</h2>
             <p>
-              Electrical and Automation Engineering student at the National Engineering School of Gabès . Passionate about artificial intelligence, machine learning, and electronic systems, I am driven by innovation and continuous learning. I stand out for my analytical mindset, creativity, and ability to adapt to emerging technologies.
+              Je suis élève-ingénieur en Génie Électrique et Automatique à l’École Nationale d’Ingénieurs de Gabès. Passionné par l’intelligence artificielle, l’apprentissage automatique et les systèmes électroniques, je suis animé par l’innovation et l’apprentissage continu. Je me distingue par mon esprit analytique, ma créativité et ma capacité à m’adapter aux nouvelles technologies.
             </p>
           </div>
         </div>
@@ -121,61 +126,87 @@ export default function About() {
         </div>
       </section>
 
-      {/* Certifications */}
-      <section className={`section ${styles.certificationsSection}`}>
-        <div className="container">
-          <h2 className="section-title">📜 Certifications</h2>
-          <div className={styles.certificationsGrid}>
-            {certifications.map((cert, index) => (
-              <div key={index} className="card">
-                <div className={styles.certIcon}>{cert.icon}</div>
-                <h3>{cert.name}</h3>
-                <p className={styles.issuer}>{cert.issuer}</p>
-              </div>
-            ))}
-          </div>
+{/* Certifications */}
+<section className={`section ${styles.certificationsSection}`}>
+  <div className="container">
+    <h2 className="section-title">📜 Certifications</h2>
+    <div className={styles.certificationsGrid}>
+      {certifications.map((cert, index) => (
+        <div key={index} className="card">
+          <h3>{cert.name}</h3>
+          <p className={styles.issuer}>{cert.issuer}</p>
         </div>
-      </section>
+      ))}
+    </div>
+  </div>
+</section>
+
 
       {/* Skills */}
       <section className="section">
-        <div className="container">
-          <h2 className="section-title">🛠️ Compétences Techniques</h2>
-          <div className={styles.skillsContainer}>
-            <div className="card">
-              <h3>Langages de Programmation</h3>
-              <div className={styles.skillTags}>
-                <span>Python</span>
-                <span>JavaScript</span>
-                <span>C++</span>
-                <span>C#</span>
-                <span>HTML/CSS</span>
-                <span>PHP</span>
-              </div>
-            </div>
-            <div className="card">
-              <h3>Frameworks & Libraries</h3>
-              <div className={styles.skillTags}>
-                <span>React</span>
-                <span>Angular</span>
-                <span>Node.js</span>
-                <span>Express</span>
-                <span>Symfony</span>
-                <span>Flutter</span>
-              </div>
-            </div>
-            <div className="card">
-              <h3>Big Data & Bases de Données</h3>
-              <div className={styles.skillTags}>
-                <span>PySpark</span>
-                <span>Hadoop</span>
-                <span>HBase</span>
-                <span>MongoDB</span>
-                <span>SQL</span>
-              </div>
-            </div>
-          </div>
+        {/* Skills */}
+<section className="section">
+  <div className="container">
+    <h2 className="section-title">🛠️ Compétences Techniques</h2>
+
+    <div className={styles.skillsContainer}>
+      {/* Programming */}
+      <div className="card">
+        <h3>Programmation & Algorithmique</h3>
+        <div className={styles.skillTags}>
+          <span>C </span>
+          <span>C++ </span>
+          <span>Python </span>
+          <span>MATLAB </span>
+          <span>SQL </span>
+          <span>JavaScript </span>
+          <span>POO </span>
         </div>
+      </div>
+
+      {/* Embedded Systems */}
+      <div className="card">
+        <h3>Systèmes Embarqués & Électronique</h3>
+        <div className={styles.skillTags}>
+          <span>STM32 </span>
+          <span>ESP32 </span>
+          <span>Arduino </span>
+          <span>Raspberry Pi </span>
+          <span>Linux </span>
+          <span>UART </span>
+          <span>SPI </span>
+          <span>I2C </span>
+        </div>
+      </div>
+
+      {/* Design & Simulation */}
+      <div className="card">
+        <h3>Conception & Simulation</h3>
+        <div className={styles.skillTags}>
+          <span>Simulink </span>
+          <span>PCB Design </span>
+          <span>Electronic Circuits </span>
+          <span>Signal Processing </span>
+        </div>
+      </div>
+
+      {/* Software & Web */}
+      <div className="card">
+        <h3>Développement Logiciel & Web</h3>
+        <div className={styles.skillTags}>
+          <span>MERN Stack </span>
+          <span>React </span>
+          <span>Node.js </span>
+          <span>Express </span>
+          <span>MongoDB </span>
+          <span>REST APIs </span>
+          <span>Git </span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
       </section>
     </div>
   )

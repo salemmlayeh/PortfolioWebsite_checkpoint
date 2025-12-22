@@ -25,8 +25,8 @@ export default function Footer() {
           <div className={styles.footerSection}>
             <h3 className={styles.footerTitle}>Salem Amine Mlayeh</h3>
             <p className={styles.footerDescription}>
-             Electrical and Automation Engineering student
-Passionate about artificial intelligence, machine learning, and electronic systems,
+             Étudiant en Génie Électrique et Automatisation
+Passionné par l’intelligence artificielle,machine learning, les systèmes embarqués, l’automatique et les systèmes électriques et électroniques
             </p>
             <div className={styles.socialLinks}>
               {socialLinks.map((social, index) => (

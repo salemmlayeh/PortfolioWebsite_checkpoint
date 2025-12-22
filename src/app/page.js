@@ -14,10 +14,10 @@ export default function Home() {
                 Bonjour, je suis <span className={styles.highlight}>Salem Amine Mlayeh</span>
               </h1>
               <h2 className={styles.heroSubtitle}>
-                Electrical and Automation Engineering student
+                élève-ingénieur en Génie Électrique et Automatique
               </h2>
               <p className={styles.heroDescription}>
-                Passionate about artificial intelligence, machine learning, and electronic systems,
+                Passionné par l’intelligence artificielle,machine learning, les systèmes embarqués, l’automatique et les systèmes électriques et électroniques,
               </p>
               <div className={styles.heroButtons}>
                 <Link href="/projects" className="btn">
@@ -47,20 +47,22 @@ export default function Home() {
           <h2 className="section-title">Compétences Clés</h2>
           <div className={styles.skillsGrid}>
             <div className="card">
-              <h3>Circuit Design and Analysis</h3>
-              <p>Proficiency in designing, simulating, and testing electrical and electronic circuits using tools like MATLAB, Multisim, or Proteus.</p>
-            </div>
-            <div className="card">
-              <h3>Control Systems and Automation</h3>
-              <p>Strong understanding of PLCs, sensors, actuators, and feedback systems used in industrial automation.</p>
-            </div>
-            <div className="card">
-              <h3>Embedded Systems and Programming</h3>
-              <p>Experience with microcontrollers (Arduino, PIC, STM32) and programming languages such as C/C++ or Python.</p>
-            </div>
-            <div className="card">
-              <h3>Power Systems and Electronics</h3>
-              <p>Knowledge of power generation, transmission, distribution, and electronic devices for energy conversion and management.</p>
+              <div className="card">
+  <h3>Conception et Analyse de Circuits</h3>
+  <p>Compétences en conception, simulation et test de circuits électriques et électroniques, avec maîtrise d’outils comme MATLAB, Multisim ou Proteus.</p>
+</div>
+<div className="card">
+  <h3>Systèmes de Contrôle et Automatisation</h3>
+  <p>Bonne connaissance des automates programmables (PLC), capteurs, actionneurs et systèmes de rétroaction utilisés en automatisation industrielle.</p>
+</div>
+<div className="card">
+  <h3>Systèmes Embarqués et Programmation</h3>
+  <p>Expérience avec les microcontrôleurs (Arduino, PIC, STM32,raspberry pi) et programmation en C/C++ et Python, pour le développement de projets embarqués et intelligents.</p>
+</div>
+<div className="card">
+  <h3>Énergies et Électronique de Puissance</h3>
+  <p>Connaissances en production, transmission et distribution d’énergie, ainsi qu’en dispositifs électroniques pour la conversion et la gestion de l’énergie.</p>
+</div>
             </div>
           </div>
         </div>
