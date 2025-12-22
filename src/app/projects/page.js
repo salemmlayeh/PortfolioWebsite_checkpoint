@@ -13,7 +13,7 @@ export default function Projects() {
       title: "Modélisation et Synthèse d'une Commande de Deux Moteurs avec MATLAB, Simulink, et TrueTime",
       description: "Implémentation d’algorithmes de commande et analyse des performances du système",
       technologies: [""],
-      image: "/images/le_schema_simulink.png",
+      image: "/images/simulink.png",
       year: "2024/2025",
       category: ""
     },
